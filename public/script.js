@@ -22,6 +22,12 @@ function flower_pic(){
    root.render(<>{page} <br></br> {new_code}</>);
 }
 
+function Blist(){
+   return (buttons.map(btn =>
+      <button key={btn.num onClick={btn.funct}}>btn.title</button>
+   ));
+}
+
 
 let page = <>
    <Blist/>
